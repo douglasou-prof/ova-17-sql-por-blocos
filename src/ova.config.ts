@@ -38,7 +38,7 @@ export const ovaConfig: OvaConfig = {
     "Ordenar resultados e limitar a quantidade de linhas.",
     "Interpretar o resultado de uma consulta sobre dados reais.",
   ],
-  publico: 'Estudantes de 14 a 17 anos (Ensino Médio Técnico)',
+  publico: 'Estudantes dos cursos de informática',
   categoria: 'Produção Didático-Tecnológica / Objeto Virtual de Aprendizagem (OVA)',
   autor: {
     nome: "Douglas Barbosa Sousa",
