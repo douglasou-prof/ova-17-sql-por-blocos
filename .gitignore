@@ -1,0 +1,32 @@
+
+!.env.example
+!.vscode/extensions.json
+# Build
+# Dependências
+# Editores e sistema
+# Logs
+# Variáveis de ambiente (nunca versionar segredos)
+# Vercel
+*.local
+*.log
+*.njsproj
+*.ntvs*
+*.sln
+*.suo
+*.sw?
+.DS_Store
+.env
+.env*
+.env.*
+.idea
+.pnpm-store
+.vercel
+.vscode/*
+dist
+dist-ssr
+logs
+node_modules
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
